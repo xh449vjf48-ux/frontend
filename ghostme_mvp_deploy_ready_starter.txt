@@ -1,0 +1,87 @@
+This is a deploy-ready MVP starter for GhostMe.
+
+STACK:
+- Frontend: Next.js (React)
+- Backend: FastAPI
+- Auth: Email + Password (upgradeable to KYC later)
+- Hosting: Any VPS / Vercel / Docker
+
+---
+
+PROJECT STRUCTURE
+
+/ghostme
+  /frontend
+  /backend
+  docker-compose.yml
+  README.md
+
+---
+
+README.md
+
+1. REQUIREMENTS
+- Node.js 18+
+- Python 3.11+
+- Docker (optional but recommended)
+
+2. RUN LOCALLY
+Frontend:
+cd frontend
+npm install
+npm run dev
+
+Backend:
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+
+3. DEPLOY
+- Frontend: Vercel / Netlify
+- Backend: Railway / Render / VPS
+
+---
+
+FRONTEND (Next.js)
+
+Key Pages:
+- Landing Page
+- Free Scan
+- Login / Register
+- Dashboard (Findings)
+
+Brand:
+- Primary Color: #0A1F44 (Dark Blue)
+- Accent: #2F80ED (Ghost Blue)
+- Background: #0E1117
+
+---
+
+BACKEND (FastAPI)
+
+Core Endpoints:
+POST /auth/register
+POST /auth/login
+POST /scan
+GET /findings
+POST /removal-request
+
+---
+
+SECURITY (MVP)
+- HTTPS only
+- Password hashing
+- Basic rate limiting
+
+---
+
+IMPORTANT
+This MVP simulates scanning & removal logic.
+Real OSINT, Dark Web, and KYC integrations are added in Phase 2.
+
+---
+
+NEXT STEPS
+- Connect Stripe
+- Add KYC provider
+- Replace mock scan with real services
